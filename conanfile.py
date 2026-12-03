@@ -11,7 +11,7 @@ class Pbkdf2Recipe(ConanFile):
     settings = "os", "compiler", "build_type", "arch"
     options = {"shared": [True, False], "fPIC": [True, False]}
     default_options = {"shared": False, "fPIC": True,}
-    export_sources = "CMakeLists.txt", "src/*", "include/*", "include/pbkdf2/*"
+    exports_sources = "CMakeLists.txt", "src/*", "include/*", "include/pbkdf2/*"
 
     def config_options(self):
         if self.settings.os == "Windows":

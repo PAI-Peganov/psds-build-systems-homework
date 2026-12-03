@@ -8,7 +8,7 @@ project(pbkdf2
 include(GNUInstallDirs)
 
 find_package(OpenSSL CONFIG REQUIRED COMPONENTS Crypto)
-find_package(CLT11 CONFIG REQUIRED)
+find_package(CLI11 CONFIG REQUIRED)
 find_package(nlohmann_json CONFIG REQUIRED)
 
 option(BUILD_SHARED_LIBS "libs are shared" OFF)
