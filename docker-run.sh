@@ -105,6 +105,7 @@ fi
 
 WORKDIR="${PWD}"
 CONAN_HOME="${WORKDIR}/.conan2/"
+#CONAN_HOME="/conan-cache"
 docker run \
   --rm \
   ${TTY_FLAG} \
